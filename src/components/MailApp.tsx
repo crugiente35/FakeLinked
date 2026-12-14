@@ -27,7 +27,7 @@ export default function MailApp() {
         read: m.read,
         date: m.receivedAt,
         fromName: lt(c.def.fromName, lang),
-        fromAddress: c.def.fromAddress ?? (c.offer ? `careers@${slug(lt(c.offer.company, 'en'))}.example` : 'team@linkedout.example'),
+        fromAddress: c.def.fromAddress ?? (c.offer ? `careers@${slug(lt(c.offer.company, 'en'))}.example` : 'team@FakeLinked.example'),
         subject: interpolate(lt(c.def.subject, lang), vars),
         body: interpolate(lt(c.def.body, lang), vars),
       };

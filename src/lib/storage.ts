@@ -1,6 +1,6 @@
 import type { Session } from '../types';
 
-const KEY = 'fake-linkedout:session:v1';
+const KEY = 'fake-FakeLinked:session:v1';
 
 export function loadSession(): Session | null {
   try {

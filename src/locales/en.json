@@ -1,21 +1,21 @@
 {
   "meta": { "name": "English" },
-  "app": { "title": "LinkedOut · Job hunt simulator" },
-  "tabs": { "jobs": "LinkedOut", "mail": "PigeonMail" },
+  "app": { "title": "FakeLinked · Job hunt simulator" },
+  "tabs": { "jobs": "FakeLinked", "mail": "PigeonMail" },
   "browser": {
     "language": "Language",
     "menu": "Menu",
     "reset": "Restart game",
     "resetConfirm": "Are you sure? Your email, applications and inbox will be erased.",
     "address": {
-      "jobs": "https://linkedout.example/jobs",
+      "jobs": "https://FakeLinked.example/jobs",
       "mail": "https://pigeonmail.example/inbox"
     }
   },
   "welcome": {
     "title": "Welcome to the junior job hunt",
     "p1": "You have a fresh degree, lots of enthusiasm and zero years of experience. Job ads ask for 5 years in technologies that have existed for 3. Good luck!",
-    "p2": "We created a brand-new email for your search. Browse LinkedOut, apply to anything you like and check your PigeonMail inbox: companies will write back (or ghost you).",
+    "p2": "We created a brand-new email for your search. Browse FakeLinked, apply to anything you like and check your PigeonMail inbox: companies will write back (or ghost you).",
     "yourName": "Your name",
     "yourEmail": "Your job-hunt email",
     "start": "Start job hunting"
@@ -26,7 +26,7 @@
     "openToWork": "Open to work",
     "applications_one": "{{count}} application sent",
     "applications_other": "{{count}} applications sent",
-    "trendingTitle": "Trending on LinkedOut",
+    "trendingTitle": "Trending on FakeLinked",
     "trending": [
       "I'm thrilled to announce I've been rejected 50 times",
       "5 leadership lessons I learned from my toaster",

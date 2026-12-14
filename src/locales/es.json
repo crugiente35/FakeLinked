@@ -1,21 +1,21 @@
 {
   "meta": { "name": "Español" },
-  "app": { "title": "LinkedOut · Simulador de búsqueda de empleo" },
-  "tabs": { "jobs": "LinkedOut", "mail": "PigeonMail" },
+  "app": { "title": "FakeLinked · Simulador de búsqueda de empleo" },
+  "tabs": { "jobs": "FakeLinked", "mail": "PigeonMail" },
   "browser": {
     "language": "Idioma",
     "menu": "Menú",
     "reset": "Reiniciar partida",
     "resetConfirm": "¿Seguro? Se borrarán tu email, tus candidaturas y tu bandeja de entrada.",
     "address": {
-      "jobs": "https://linkedout.example/empleos",
+      "jobs": "https://FakeLinked.example/empleos",
       "mail": "https://pigeonmail.example/bandeja"
     }
   },
   "welcome": {
     "title": "Bienvenido a buscar trabajo para un junior",
     "p1": "Tienes un título reciente, mucha ilusión y cero años de experiencia. Las ofertas piden 5 años en tecnologías que llevan 3 años existiendo. ¡Suerte!",
-    "p2": "Hemos creado un email nuevo para tu búsqueda. Mira LinkedOut, candídatate a lo que quieras y revisa tu bandeja de PigeonMail: las empresas te escribirán (o te ignorarán).",
+    "p2": "Hemos creado un email nuevo para tu búsqueda. Mira FakeLinked, candídatate a lo que quieras y revisa tu bandeja de PigeonMail: las empresas te escribirán (o te ignorarán).",
     "yourName": "Tu nombre",
     "yourEmail": "Tu email de búsqueda",
     "start": "Empezar a buscar trabajo"
@@ -26,7 +26,7 @@
     "openToWork": "Disponible para trabajar",
     "applications_one": "{{count}} candidatura enviada",
     "applications_other": "{{count}} candidaturas enviadas",
-    "trendingTitle": "Tendencias en LinkedOut",
+    "trendingTitle": "Tendencias en FakeLinked",
     "trending": [
       "Estoy encantado de anunciar que he sido rechazado 50 veces",
       "5 lecciones de liderazgo que aprendí de mi tostadora",

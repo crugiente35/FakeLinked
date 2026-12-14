@@ -74,7 +74,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 .avatar { width: 30px; height: 30px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 700; flex: none; }
 .avatar--lg { width: 64px; height: 64px; font-size: 26px; border: 3px solid #fff; margin: -32px auto 8px; position: relative; }
 
-/* ---------- Portal LinkedOut ---------- */
+/* ---------- Portal FakeLinked ---------- */
 .jobs__head { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 16px; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 16px; }
 .logo { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 20px; color: var(--brand); }
 .logo__mark { background: var(--brand); color: #fff; border-radius: 6px; padding: 2px 6px; font-size: 16px; }

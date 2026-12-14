@@ -8,7 +8,7 @@ export type Trigger = 'apply' | 'start';
 /** Un email que se enviará a la bandeja del jugador */
 export interface EmailDef {
   fromName: LText;
-  /** Si se omite: careers@<empresa>.example (ofertas) o team@linkedout.example */
+  /** Si se omite: careers@<empresa>.example (ofertas) o team@FakeLinked.example */
   fromAddress?: string;
   subject: LText;
   /** Admite {{name}}, {{email}}, {{company}}, {{title}} */

@@ -28,7 +28,7 @@ export default function JobsApp() {
       <header className="jobs__head">
         <div className="logo">
           <span className="logo__mark">Lo</span>
-          <span className="logo__text">LinkedOut</span>
+          <span className="logo__text">FakeLinked</span>
         </div>
         <input
           className="search"

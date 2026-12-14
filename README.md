@@ -1,8 +1,8 @@
-# LinkedOut · Simulador de búsqueda de empleo para juniors
+# FakeLinked · Simulador de búsqueda de empleo para juniors
 
 Juego web que simula un navegador con dos pestañas:
 
-- **LinkedOut** – portal parodia de LinkedIn con ofertas absurdas (y alguna buena).
+- **FakeLinked** – portal parodia de LinkedIn con ofertas absurdas (y alguna buena).
 - **PigeonMail** – tu bandeja de correo falsa, con un **email aleatorio** generado al empezar. Las ofertas te escriben ahí al candidatarte.
 
 Hecho con **React + TypeScript + Vite** y **i18next** (internacionalización).
