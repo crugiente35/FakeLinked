@@ -1,0 +1,15 @@
+{
+  "id": "welcome",
+  "trigger": "start",
+  "delaySeconds": 1,
+  "fromName": "Equipo LinkedOut",
+  "fromAddress": "team@linkedout.example",
+  "subject": {
+    "es": "¡Bienvenido a LinkedOut, {{name}}!",
+    "en": "Welcome to LinkedOut, {{name}}!"
+  },
+  "body": {
+    "es": "Hola {{name}},\n\nTu cuenta está lista. Este es tu email de búsqueda: {{email}}\n\nConsejos del equipo:\n• Pon \"apasionado\" en tu perfil. Mínimo 4 veces.\n• Candidátate a todo. Las ofertas \"junior\" que piden 5 años cuentan como \"entrenamiento\".\n• Las respuestas llegan a esta bandeja. A veces tardan. A veces no llegan nunca.\n\nUn abrazo sinérgico,\nEl equipo de LinkedOut",
+    "en": "Hi {{name}},\n\nYour account is ready. This is your job-hunt email: {{email}}\n\nTips from the team:\n• Put \"passionate\" in your profile. At least 4 times.\n• Apply to everything. \"Junior\" roles asking for 5 years count as \"training\".\n• Replies arrive in this inbox. Sometimes they take a while. Sometimes they never come.\n\nSynergistic hugs,\nThe LinkedOut team"
+  }
+}

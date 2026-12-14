@@ -1,0 +1,37 @@
+{
+  "id": "ninja-fullstack",
+  "emoji": "🥷",
+  "company": "NinjaWorks",
+  "title": {
+    "es": "Full Stack Ninja Rockstar Unicornio (Junior)",
+    "en": "Full Stack Ninja Rockstar Unicorn (Junior)"
+  },
+  "location": { "es": "Valencia · Remoto", "en": "Valencia · Remote" },
+  "type": { "es": "Jornada completa", "en": "Full-time" },
+  "salary": { "es": "21.000 € brutos/año + \"cultura\"", "en": "€21,000 gross/year + \"culture\"" },
+  "posted": { "es": "Hace 3 días", "en": "3 days ago" },
+  "applicants": 276,
+  "tags": ["Full Stack", "DevOps", "Diseño", "Marketing", "Contabilidad"],
+  "description": {
+    "es": "Buscamos un/a Full Stack Ninja capaz de hacer frontend, backend, diseño, DevOps, marketing y, ocasionalmente, atención telefónica.\n\nSerás el único miembro del equipo técnico, así que tendrás mucha autonomía (y mucha responsabilidad).",
+    "en": "We're looking for a Full Stack Ninja able to do frontend, backend, design, DevOps, marketing and, occasionally, phone support.\n\nYou'll be the only member of the tech team, so you'll have lots of autonomy (and lots of responsibility)."
+  },
+  "requirements": {
+    "es": ["React, Vue, Angular, Svelte (y los que salgan esta semana)", "Node, Django, Spring, .NET", "AWS, Azure y GCP", "Figma, Photoshop y Excel avanzado", "Prueba técnica previa (te la enviamos nosotros)"],
+    "en": ["React, Vue, Angular, Svelte (and whatever comes out this week)", "Node, Django, Spring, .NET", "AWS, Azure and GCP", "Figma, Photoshop and advanced Excel", "Prior technical test (we'll send it to you)"]
+  },
+  "emails": [
+    {
+      "delaySeconds": 25,
+      "fromName": "NinjaWorks · Hiring",
+      "subject": {
+        "es": "Prueba técnica: ¡solo 14 horas!",
+        "en": "Technical test: only 14 hours!"
+      },
+      "body": {
+        "es": "Hola {{name}},\n\n¡Nos ha gustado tu candidatura! El siguiente paso es una pequeña prueba técnica:\n\n1. Construye un clon de nuestra plataforma completa.\n2. Despliégala en producción.\n3. Escribe tests (cobertura mínima: 100%).\n4. Diseña el logo.\n\nTiempo estimado: \"un par de horitas\" (14, según nuestro último candidato).\n\nNo podemos pagarte por la prueba, pero tampoco la vamos a usar en producción. Probablemente.\n\nUn saludo ninja,\nNinjaWorks",
+        "en": "Hi {{name}},\n\nWe liked your application! The next step is a small technical test:\n\n1. Build a clone of our entire platform.\n2. Deploy it to production.\n3. Write tests (minimum coverage: 100%).\n4. Design the logo.\n\nEstimated time: \"a couple of hours\" (14, according to our last candidate).\n\nWe can't pay you for the test, but we won't use it in production either. Probably.\n\nNinja regards,\nNinjaWorks"
+      }
+    }
+  ]
+}

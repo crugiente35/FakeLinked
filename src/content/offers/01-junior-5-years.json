@@ -1,0 +1,59 @@
+{
+  "id": "junior-5-years",
+  "emoji": "🧑‍💻",
+  "company": "SynergyBuzz Solutions",
+  "title": {
+    "es": "Desarrollador Junior (mín. 5 años de experiencia)",
+    "en": "Junior Developer (5+ years of experience required)"
+  },
+  "location": { "es": "Madrid · Híbrido (5 días en oficina)", "en": "Madrid · Hybrid (5 days in office)" },
+  "type": { "es": "Jornada completa", "en": "Full-time" },
+  "salary": { "es": "18.000 € – 20.000 € brutos/año", "en": "€18,000 – €20,000 gross/year" },
+  "posted": { "es": "Hace 2 horas", "en": "2 hours ago" },
+  "applicants": 842,
+  "tags": ["React", "Java", "SAP", "Pasión"],
+  "description": {
+    "es": "Buscamos a un/a junior para unirse a nuestra familia (no somos una empresa, somos una familia) y crecer con nosotros.\n\nTrabajarás en proyectos disruptivos que mueven el needle de forma sinérgica. Ofrecemos fruta fresca los jueves y un ambiente joven donde todos llevamos muchos sombreros.",
+    "en": "We're looking for a junior to join our family (we're not a company, we're a family) and grow with us.\n\nYou'll work on disruptive projects that move the needle synergistically. We offer fresh fruit on Thursdays and a young environment where everyone wears many hats."
+  },
+  "requirements": {
+    "es": [
+      "5+ años de experiencia en React (que salió hace 3)",
+      "Dominio de Java, Python, C#, Go y \"lo que haga falta\"",
+      "Disponibilidad para \"echar una mano\" los fines de semana",
+      "Pasión (no negociable)"
+    ],
+    "en": [
+      "5+ years of experience in React (released 3 years ago)",
+      "Mastery of Java, Python, C#, Go and \"whatever is needed\"",
+      "Availability to \"lend a hand\" on weekends",
+      "Passion (non-negotiable)"
+    ]
+  },
+  "emails": [
+    {
+      "delaySeconds": 4,
+      "fromName": "SynergyBuzz · Talento",
+      "subject": {
+        "es": "Hemos recibido tu candidatura ({{title}})",
+        "en": "We received your application ({{title}})"
+      },
+      "body": {
+        "es": "Hola {{name}},\n\n¡Gracias por tu interés en {{company}}! Tu candidatura es muy importante para nosotros (tanto como las otras 841).\n\nUn algoritmo revisará tu CV en las próximas semanas.\n\nSinergias,\nEl equipo de Talento",
+        "en": "Hi {{name}},\n\nThank you for your interest in {{company}}! Your application is very important to us (as important as the other 841).\n\nAn algorithm will review your CV in the coming weeks.\n\nSynergies,\nThe Talent team"
+      }
+    },
+    {
+      "delaySeconds": 40,
+      "fromName": "SynergyBuzz · Talento",
+      "subject": {
+        "es": "Sobre tu candidatura a {{title}}",
+        "en": "About your application for {{title}}"
+      },
+      "body": {
+        "es": "Hola {{name}},\n\nTras una cuidadosa evaluación (4 segundos), hemos decidido continuar con candidatos con un perfil más alineado: más experiencia, menos salario y más pasión.\n\nConservaremos tu CV en nuestra base de datos para futuras oportunidades (lo borraremos en cuanto cierres esta pestaña).\n\n¡Mucho ánimo!\nSynergyBuzz Solutions",
+        "en": "Hi {{name}},\n\nAfter careful evaluation (4 seconds), we have decided to move forward with candidates with a more aligned profile: more experience, lower salary and more passion.\n\nWe'll keep your CV in our database for future opportunities (we'll delete it as soon as you close this tab).\n\nKeep your head up!\nSynergyBuzz Solutions"
+      }
+    }
+  ]
+}

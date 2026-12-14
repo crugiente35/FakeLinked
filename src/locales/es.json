@@ -1,0 +1,62 @@
+{
+  "meta": { "name": "Español" },
+  "app": { "title": "LinkedOut · Simulador de búsqueda de empleo" },
+  "tabs": { "jobs": "LinkedOut", "mail": "PigeonMail" },
+  "browser": {
+    "language": "Idioma",
+    "menu": "Menú",
+    "reset": "Reiniciar partida",
+    "resetConfirm": "¿Seguro? Se borrarán tu email, tus candidaturas y tu bandeja de entrada.",
+    "address": {
+      "jobs": "https://linkedout.example/empleos",
+      "mail": "https://pigeonmail.example/bandeja"
+    }
+  },
+  "welcome": {
+    "title": "Bienvenido a buscar trabajo para un junior",
+    "p1": "Tienes un título reciente, mucha ilusión y cero años de experiencia. Las ofertas piden 5 años en tecnologías que llevan 3 años existiendo. ¡Suerte!",
+    "p2": "Hemos creado un email nuevo para tu búsqueda. Mira LinkedOut, candídatate a lo que quieras y revisa tu bandeja de PigeonMail: las empresas te escribirán (o te ignorarán).",
+    "yourName": "Tu nombre",
+    "yourEmail": "Tu email de búsqueda",
+    "start": "Empezar a buscar trabajo"
+  },
+  "jobs": {
+    "search": "Buscar puestos, empresas o tecnologías",
+    "headline": "Junior en busca de oportunidades (y de experiencia)",
+    "openToWork": "Disponible para trabajar",
+    "applications_one": "{{count}} candidatura enviada",
+    "applications_other": "{{count}} candidaturas enviadas",
+    "trendingTitle": "Tendencias en LinkedOut",
+    "trending": [
+      "Estoy encantado de anunciar que he sido rechazado 50 veces",
+      "5 lecciones de liderazgo que aprendí de mi tostadora",
+      "Se busca junior con 10 años de experiencia (urgente)",
+      "Mi café y yo: una historia de resiliencia"
+    ],
+    "listTitle": "Ofertas para ti",
+    "results_one": "{{count}} resultado",
+    "results_other": "{{count}} resultados",
+    "noResults": "Ninguna oferta coincide con tu búsqueda.",
+    "noOffersFolder": "No hay ofertas. Añade archivos .json en src/content/offers/.",
+    "selectOne": "Selecciona una oferta para ver el detalle.",
+    "applicants_one": "{{count}} candidato",
+    "applicants_other": "{{count}} candidatos",
+    "apply": "Candidatarme",
+    "applied": "Candidatura enviada",
+    "appliedHint": "Revisa tu bandeja de PigeonMail: pueden responderte en cualquier momento.",
+    "about": "Sobre el puesto",
+    "requirements": "Requisitos"
+  },
+  "mail": {
+    "inbox": "Bandeja de entrada",
+    "empty": "Tu bandeja está vacía. Candidátate a alguna oferta y espera respuesta.",
+    "selectOne": "Selecciona un correo para leerlo.",
+    "markAllRead": "Marcar todo como leído",
+    "back": "Volver",
+    "to": "Para",
+    "delete": "Eliminar",
+    "newEmail": "Nuevo correo",
+    "unread_one": "{{count}} correo sin leer",
+    "unread_other": "{{count}} correos sin leer"
+  }
+}

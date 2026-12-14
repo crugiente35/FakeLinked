@@ -1,0 +1,38 @@
+{
+  "id": "fast-money",
+  "emoji": "💸",
+  "company": "QuickCash Global",
+  "title": {
+    "es": "Asistente Virtual – ¡Gana 3.000 €/semana desde casa!",
+    "en": "Virtual Assistant – Earn €3,000/week from home!"
+  },
+  "location": { "es": "100 % remoto · Desde tu sofá", "en": "100% remote · From your couch" },
+  "type": { "es": "Flexible", "en": "Flexible" },
+  "salary": { "es": "¡3.000 €/semana! (garantizado*)", "en": "€3,000/week! (guaranteed*)" },
+  "posted": { "es": "Hace 5 minutos", "en": "5 minutes ago" },
+  "applicants": 15,
+  "tags": ["Sin experiencia", "Sin estudios", "Sin entrevista"],
+  "description": {
+    "es": "¿Quieres ganar dinero rápido sin experiencia ni estudios? ¡Este es TU momento!\n\nSolo necesitas un móvil, ganas y completar nuestra formación inicial. Plazas limitadas. Responde YA.\n\n*Garantizado para nosotros.",
+    "en": "Want to make fast money with no experience or degree? This is YOUR moment!\n\nAll you need is a phone, motivation and to complete our initial training. Limited spots. Reply NOW.\n\n*Guaranteed for us."
+  },
+  "requirements": {
+    "es": ["Tener un móvil", "Tener 49 € (ver email)", "No hacer demasiadas preguntas"],
+    "en": ["Own a phone", "Have €49 (see email)", "Don't ask too many questions"]
+  },
+  "emails": [
+    {
+      "delaySeconds": 10,
+      "fromName": "Mr. Johnson (QuickCash)",
+      "fromAddress": "johnson.hr.vip@quickcash-global.example",
+      "subject": {
+        "es": "¡¡HAS SIDO SELECCIONADO/A!! URGENTE (responde en 10 min)",
+        "en": "YOU'VE BEEN SELECTED!! URGENT (reply within 10 min)"
+      },
+      "body": {
+        "es": "QUERIDO/A {{name}}:\n\n¡Enhorabuena! De entre 15 candidatos HAS SIDO ELEGIDO/A para el puesto.\n\nPara activar tu cuenta solo debes pagar el kit de formación: 49 € por Bizum, o en tarjetas regalo (¡los códigos por foto!).\n\nPASO 1: Paga 49 €\nPASO 2: Envíanos tu DNI y los datos de tu banco \"para el contrato\"\nPASO 3: ¡Ganar dinero!\n\nSaludos,\nMr. Johnson, Director de RRHH (y de todo lo demás)\n\n—\n💡 Esto es una parodia, pero en la vida real: si una oferta te pide dinero por adelantado, es una estafa. Nunca pagues por trabajar.",
+        "en": "DEAR {{name}}:\n\nCongratulations! Out of 15 candidates YOU HAVE BEEN CHOSEN for the position.\n\nTo activate your account you only need to pay the training kit: €49 by bank transfer, or gift cards (send the codes by photo!).\n\nSTEP 1: Pay €49\nSTEP 2: Send us your ID and bank details \"for the contract\"\nSTEP 3: Earn money!\n\nRegards,\nMr. Johnson, HR Director (and everything else)\n\n—\n💡 This is a parody, but in real life: if a job asks you for money up front, it's a scam. Never pay to work."
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "data-scientist-junior",
+  "emoji": "📊",
+  "company": "DataDreams AI",
+  "title": {
+    "es": "Data Scientist Junior (Doctorado + 10 años)",
+    "en": "Junior Data Scientist (PhD + 10 years)"
+  },
+  "location": { "es": "Bilbao · Presencial", "en": "Bilbao · On-site" },
+  "type": { "es": "Jornada completa", "en": "Full-time" },
+  "salary": { "es": "22.000 € brutos/año", "en": "€22,000 gross/year" },
+  "posted": { "es": "Hace 5 días", "en": "5 days ago" },
+  "applicants": 98,
+  "tags": ["Python", "IA", "Machine Learning", "Doctorado"],
+  "description": {
+    "es": "Ayúdanos a revolucionar el sector con inteligencia artificial. Trabajarás con datos, modelos y, sobre todo, con presentaciones de PowerPoint para la dirección.",
+    "en": "Help us revolutionize the sector with artificial intelligence. You'll work with data, models and, above all, PowerPoint presentations for management."
+  },
+  "requirements": {
+    "es": ["Doctorado en un campo relacionado (o 2 másters)", "10 años de experiencia en IA generativa (el término tiene 3)", "Publicaciones en revistas de impacto", "Inglés nativo y alemán C2"],
+    "en": ["PhD in a related field (or 2 masters)", "10 years of experience in generative AI (the term is 3 years old)", "Publications in high-impact journals", "Native English and C2 German"]
+  },
+  "emails": [
+    {
+      "delaySeconds": 8,
+      "fromName": "DataDreams · Selección (automático)",
+      "subject": {
+        "es": "Tu CV ha sido leído por una IA (que lo ha leído mal)",
+        "en": "Your CV was read by an AI (which misread it)"
+      },
+      "body": {
+        "es": "Hola {{name}},\n\nNuestro sistema de selección basado en IA ha analizado tu CV y ha concluido lo siguiente:\n\n• Perfil detectado: \"Cocinero de sushi\"\n• Experiencia estimada: -2 años\n• Probabilidad de encajar en {{title}}: 0,3%\n\nSi crees que se trata de un error, puedes reclamar rellenando el formulario de 47 pasos que NO adjuntamos.\n\nGracias por confiar en {{company}},\nUn algoritmo",
+        "en": "Hi {{name}},\n\nOur AI-based selection system has analyzed your CV and concluded the following:\n\n• Detected profile: \"Sushi chef\"\n• Estimated experience: -2 years\n• Probability of fitting {{title}}: 0.3%\n\nIf you think this is a mistake, you can appeal by filling in the 47-step form that we are NOT attaching.\n\nThanks for trusting {{company}},\nAn algorithm"
+      }
+    }
+  ]
+}

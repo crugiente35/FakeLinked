@@ -1,0 +1,15 @@
+{
+  "id": "recruiter-bot",
+  "trigger": "start",
+  "delaySeconds": 45,
+  "fromName": "Recruiter Bot 3000",
+  "fromAddress": "opportunities@talentsynergy.example",
+  "subject": {
+    "es": "He visto tu perfil y me ha ENCANTADO (oferta única)",
+    "en": "I saw your profile and I LOVED it (one-of-a-kind offer)"
+  },
+  "body": {
+    "es": "Hola {{name}},\n\nHe visto tu perfil y creo que encajas PERFECTAMENTE en una oportunidad que tengo.\n\nPuesto: Junior (mínimo 7 años de experiencia)\nUbicación: Remoto (pero 3 días presencial)\nSalario: \"Competitivo\" (no te lo puedo decir)\n\nSi no te interesa, ¿conoces a alguien con 7 años de experiencia que sea junior?\n\nSaludos cordiales,\nRecruiter Bot 3000\n(He enviado este mismo mensaje a 14.000 personas)",
+    "en": "Hi {{name}},\n\nI saw your profile and I think you're a PERFECT fit for an opportunity I have.\n\nRole: Junior (7+ years of experience)\nLocation: Remote (but 3 days on-site)\nSalary: \"Competitive\" (I can't tell you)\n\nIf you're not interested, do you know anyone with 7 years of experience who is junior?\n\nKind regards,\nRecruiter Bot 3000\n(I sent this exact message to 14,000 people)"
+  }
+}

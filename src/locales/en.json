@@ -1,0 +1,62 @@
+{
+  "meta": { "name": "English" },
+  "app": { "title": "LinkedOut · Job hunt simulator" },
+  "tabs": { "jobs": "LinkedOut", "mail": "PigeonMail" },
+  "browser": {
+    "language": "Language",
+    "menu": "Menu",
+    "reset": "Restart game",
+    "resetConfirm": "Are you sure? Your email, applications and inbox will be erased.",
+    "address": {
+      "jobs": "https://linkedout.example/jobs",
+      "mail": "https://pigeonmail.example/inbox"
+    }
+  },
+  "welcome": {
+    "title": "Welcome to the junior job hunt",
+    "p1": "You have a fresh degree, lots of enthusiasm and zero years of experience. Job ads ask for 5 years in technologies that have existed for 3. Good luck!",
+    "p2": "We created a brand-new email for your search. Browse LinkedOut, apply to anything you like and check your PigeonMail inbox: companies will write back (or ghost you).",
+    "yourName": "Your name",
+    "yourEmail": "Your job-hunt email",
+    "start": "Start job hunting"
+  },
+  "jobs": {
+    "search": "Search roles, companies or technologies",
+    "headline": "Junior looking for opportunities (and experience)",
+    "openToWork": "Open to work",
+    "applications_one": "{{count}} application sent",
+    "applications_other": "{{count}} applications sent",
+    "trendingTitle": "Trending on LinkedOut",
+    "trending": [
+      "I'm thrilled to announce I've been rejected 50 times",
+      "5 leadership lessons I learned from my toaster",
+      "Junior wanted with 10 years of experience (urgent)",
+      "Me and my coffee: a story of resilience"
+    ],
+    "listTitle": "Jobs for you",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "noResults": "No offers match your search.",
+    "noOffersFolder": "There are no offers. Add .json files to src/content/offers/.",
+    "selectOne": "Select an offer to see the details.",
+    "applicants_one": "{{count}} applicant",
+    "applicants_other": "{{count}} applicants",
+    "apply": "Apply now",
+    "applied": "Application sent",
+    "appliedHint": "Check your PigeonMail inbox: they may reply at any moment.",
+    "about": "About the role",
+    "requirements": "Requirements"
+  },
+  "mail": {
+    "inbox": "Inbox",
+    "empty": "Your inbox is empty. Apply to some offers and wait for a reply.",
+    "selectOne": "Select an email to read it.",
+    "markAllRead": "Mark all as read",
+    "back": "Back",
+    "to": "To",
+    "delete": "Delete",
+    "newEmail": "New email",
+    "unread_one": "{{count}} unread email",
+    "unread_other": "{{count}} unread emails"
+  }
+}

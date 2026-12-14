@@ -1,0 +1,49 @@
+{
+  "id": "friendly-junior",
+  "emoji": "🌱",
+  "company": "Friendly Corp",
+  "title": {
+    "es": "Desarrollador/a Junior (¡de verdad!)",
+    "en": "Junior Developer (for real!)"
+  },
+  "location": { "es": "Sevilla · Híbrido (2 días en oficina)", "en": "Seville · Hybrid (2 days in office)" },
+  "type": { "es": "Jornada completa · Contrato indefinido", "en": "Full-time · Permanent contract" },
+  "salary": { "es": "26.000 € – 30.000 € brutos/año", "en": "€26,000 – €30,000 gross/year" },
+  "posted": { "es": "Hace 6 horas", "en": "6 hours ago" },
+  "applicants": 41,
+  "tags": ["JavaScript", "Mentoring", "Formación pagada"],
+  "description": {
+    "es": "Buscamos a una persona junior con ganas de aprender. Tendrás un mentor asignado, formación pagada y un equipo que te explicará las cosas sin ponerte los ojos en blanco.\n\nTe contamos el salario, el horario y las tecnologías en el anuncio. Sí, es raro, pero nos gusta así.",
+    "en": "We're looking for a junior who wants to learn. You'll have an assigned mentor, paid training and a team that will explain things without rolling their eyes.\n\nWe tell you the salary, schedule and technologies right in the ad. Yes, it's weird, but we like it that way."
+  },
+  "requirements": {
+    "es": ["Conocimientos básicos de JavaScript", "Ganas de aprender", "Saber pedir ayuda"],
+    "en": ["Basic JavaScript knowledge", "Eagerness to learn", "Knowing how to ask for help"]
+  },
+  "emails": [
+    {
+      "delaySeconds": 5,
+      "fromName": "Laura · Friendly Corp",
+      "subject": {
+        "es": "Hemos recibido tu candidatura, {{name}}",
+        "en": "We received your application, {{name}}"
+      },
+      "body": {
+        "es": "Hola {{name}},\n\nGracias por candidatarte. Una persona real (yo, Laura) leerá tu CV esta semana y te responderemos en un máximo de 5 días laborables, aunque sea para decirte que no.\n\nUn saludo,\nLaura",
+        "en": "Hi {{name}},\n\nThanks for applying. A real person (me, Laura) will read your CV this week and we'll reply within 5 business days at most, even if it's a no.\n\nBest,\nLaura"
+      }
+    },
+    {
+      "delaySeconds": 40,
+      "fromName": "Laura · Friendly Corp",
+      "subject": {
+        "es": "¡Nos encantaría conocerte! Invitación a entrevista 🎉",
+        "en": "We'd love to meet you! Interview invitation 🎉"
+      },
+      "body": {
+        "es": "Hola {{name}},\n\n¡Buenas noticias! Hemos leído tu CV con calma y nos gustaría conocerte.\n\nTe proponemos una charla informal de 30 minutos por videollamada para hablar de ti, del equipo y de lo que quieres aprender. Sin prueba técnica de 14 horas, lo prometemos.\n\nElige el día y la hora que mejor te vengan respondiendo a este correo.\n\n¡Enhorabuena por llegar hasta aquí!\nLaura\n\n🏆 Has encontrado una oferta de verdad. ¡Buen trabajo!",
+        "en": "Hi {{name}},\n\nGood news! We read your CV carefully and would love to meet you.\n\nWe suggest an informal 30-minute video call to talk about you, the team and what you want to learn. No 14-hour technical test, we promise.\n\nPick the day and time that suit you best by replying to this email.\n\nCongratulations on getting this far!\nLaura\n\n🏆 You found a real offer. Well done!"
+      }
+    }
+  ]
+}

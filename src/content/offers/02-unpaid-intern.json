@@ -1,0 +1,37 @@
+{
+  "id": "unpaid-intern",
+  "emoji": "🚀",
+  "company": "Startupify",
+  "title": {
+    "es": "Becario/a Apasionado/a (remunerado en visibilidad)",
+    "en": "Passionate Intern (paid in exposure)"
+  },
+  "location": { "es": "Barcelona · Remoto (con tu propio portátil)", "en": "Barcelona · Remote (bring your own laptop)" },
+  "type": { "es": "Prácticas", "en": "Internship" },
+  "salary": { "es": "Mucha visibilidad + pizza", "en": "Lots of exposure + pizza" },
+  "posted": { "es": "Hace 1 día", "en": "1 day ago" },
+  "applicants": 3120,
+  "tags": ["Growth hacking", "Ninja", "Visibilidad"],
+  "description": {
+    "es": "Somos una startup en fase pre-semilla que va a cambiar el mundo con una app de recordatorios de beber agua con blockchain.\n\nBuscamos a alguien con ganas de comerse el mundo, 40 horas semanales y una cuenta de LinkedOut con 500+ conexiones.",
+    "en": "We're a pre-seed startup that will change the world with a water-reminder app powered by blockchain.\n\nWe're looking for someone hungry to eat the world, 40 hours a week and a LinkedOut account with 500+ connections."
+  },
+  "requirements": {
+    "es": ["Hambre de éxito", "Disponibilidad inmediata (y mental)", "Experiencia previa como becario (remunerado en visibilidad)"],
+    "en": ["Hunger for success", "Immediate availability (and mental)", "Previous experience as an intern (paid in exposure)"]
+  },
+  "emails": [
+    {
+      "delaySeconds": 6,
+      "fromName": "Chad, CEO @ Startupify",
+      "subject": {
+        "es": "¡¡BIENVENIDO/A A LA FAMILIA!! 🚀🚀🚀",
+        "en": "WELCOME TO THE FAMILY!! 🚀🚀🚀"
+      },
+      "body": {
+        "es": "¡{{name}}!\n\nNo hace falta entrevista, ¡tu energía se nota desde aquí!\n\nEmpiezas mañana a las 7:00. Trae:\n• Tu portátil\n• Tu cargador\n• Tu monitor (opcional pero lo agradecemos)\n• Tu propio café\n\nTu primera tarea: rediseñar nuestra marca, la web, la app y el logo. Tienes hasta las 18:00.\n\nTe pagaremos en visibilidad: te mencionaremos en nuestro próximo post.\n\n¡A por todas!\nChad\nCEO · Visionario · Ponente de TEDx (en mi salón)",
+        "en": "{{name}}!!\n\nNo interview needed, your energy shows from here!\n\nYou start tomorrow at 7:00 AM. Bring:\n• Your laptop\n• Your charger\n• Your monitor (optional but appreciated)\n• Your own coffee\n\nYour first task: redesign our brand, website, app and logo. You have until 6 PM.\n\nWe'll pay you in exposure: we'll mention you in our next post.\n\nLet's gooo!\nChad\nCEO · Visionary · TEDx Speaker (in my living room)"
+      }
+    }
+  ]
+}
