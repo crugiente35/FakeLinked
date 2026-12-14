@@ -8,7 +8,7 @@
     "reset": "Restart game",
     "resetConfirm": "Are you sure? Your email, applications and inbox will be erased.",
     "address": {
-      "jobs": "https://FakeLinked.example/jobs",
+      "jobs": "https://fakelinked.example/jobs",
       "mail": "https://pigeonmail.example/inbox"
     }
   },

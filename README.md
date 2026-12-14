@@ -1,65 +1,66 @@
-# FakeLinked · Simulador de búsqueda de empleo para juniors
+# FakeLinked · Job-hunt simulator for juniors
 
-Juego web que simula un navegador con dos pestañas:
+A web game that simulates a browser with two tabs:
 
-- **FakeLinked** – portal parodia de LinkedIn con ofertas absurdas (y alguna buena).
-- **PigeonMail** – tu bandeja de correo falsa, con un **email aleatorio** generado al empezar. Las ofertas te escriben ahí al candidatarte.
+- **FakeLinked** – a LinkedIn parody portal full of absurd job offers (and the occasional good one).
+- **PigeonMail** – your fake mailbox, with a **random email address** generated when you start. Job offers write to you there when you apply.
 
-Hecho con **React + TypeScript + Vite** y **i18next** (internacionalización).
+Built with **React + TypeScript + Vite** and **i18next** (internationalization).
 
-## Características
+## Features
 
-- 🌐 **Multi-idioma**: UI y contenido traducibles (incluye `es` y `en`). Añadir un idioma = añadir un JSON.
-- 📂 **Ofertas por carpeta**: suelta un `.json` en `src/content/offers/` y aparece en el portal. Ver [`src/content/README.md`](src/content/README.md).
-- ✉️ **Las ofertas envían correos** al email falso del jugador (con retraso configurable).
-- 💾 **Guardado automático** de la sesión en `localStorage` (email, candidaturas, bandeja, idioma).
-- 👋 Mensaje de bienvenida la primera vez («Bienvenido a buscar trabajo para un junior»).
-- ↺ Menú ⋮ → «Reiniciar partida» genera un email nuevo.
+- 🌐 **Multi-language**: translatable UI and content (includes `es` and `en`). Adding a language = adding a JSON file.
+- 📂 **Offers by folder**: drop a `.json` file into `src/content/offers/` and it shows up in the portal. See [`src/content/README.md`](src/content/README.md).
+- ✉️ **Offers send emails** to the player's fake address (with configurable delay).
+- 💾 **Automatic session saving** in `localStorage` (email, applications, inbox, language).
+- 👋 Welcome message on the first visit ("Welcome to the junior job hunt").
+- ↺ Menu ⋮ → "Restart game" generates a new email address.
 
-## Desarrollo
+## Development
 
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run build      # genera dist/
+npm run build      # generates dist/
 npm run preview
 ```
 
-## Publicar en GitHub Pages
+## Publish to GitHub Pages
 
-1. Crea un repositorio en GitHub y sube el proyecto a la rama `main`:
+1. Create a repository on GitHub and push the project to the `main` branch:
    ```bash
-   git init && git add . && git commit -m "Primer commit"
+   git init && git add . && git commit -m "First commit"
    git branch -M main
-   git remote add origin https://github.com/<usuario>/<repo>.git
+   git remote add origin https://github.com/<user>/<repo>.git
    git push -u origin main
    ```
-2. En GitHub: **Settings → Pages → Source: GitHub Actions**.
-3. Cada `push` a `main` ejecuta `.github/workflows/deploy.yml` y publica el juego en
-   `https://<usuario>.github.io/<repo>/`.
+2. On GitHub: **Settings → Pages → Source: GitHub Actions**.
+3. Every `push` to `main` runs `.github/workflows/deploy.yml` and publishes the game at
+   `https://<user>.github.io/<repo>/`.
 
-(`vite.config.ts` usa `base: './'`, así que funciona con cualquier nombre de repositorio.)
+(`vite.config.ts` uses `base: './'`, so it works with any repository name.)
 
-## Estructura
+## Structure
 
 ```
 src/
   content/
-    offers/      ← una oferta por archivo .json
-    emails/      ← emails sueltos (bienvenida, spam…)
-  locales/       ← un archivo por idioma de la interfaz
-  lib/           ← catálogo (carga carpetas), identidad aleatoria, guardado, traducción
-  store/         ← estado del juego + reloj de entrega de emails
+    offers/      ← one offer per .json file
+    emails/      ← standalone emails (welcome, spam…)
+  locales/       ← one file per interface language
+  lib/           ← catalog (folder loading), random identity, saving, translation
+  store/         ← game state + email delivery clock
   components/    ← BrowserFrame, JobsApp, MailApp, WelcomeModal
 ```
 
-## Actualizar el juego
+## Updating the game
 
-- **Nuevas ofertas/emails/idiomas**: solo archivos JSON (sin tocar código).
-- **Cambios de formato guardado**: sube `version` en `src/lib/storage.ts` y `src/types.ts` para invalidar partidas antiguas.
-- **Dependencias**: `npm update` (o Dependabot/Renovate en GitHub).
+- **New offers/emails/languages**: JSON files only (no code changes).
+- **Save format changes**: bump `version` in `src/lib/storage.ts` and `src/types.ts` to invalidate old saves.
+- **Dependencies**: `npm update` (or Dependabot/Renovate on GitHub).
 
-> Los dominios de correo del juego usan `.example`, reservado para ejemplos: nunca son direcciones reales.
+> The game's email domains use `.example`, which is reserved for examples: they are never real addresses.
 
 ## Disclaimer
-Juego creado como broma (todo, menos este mensaje ha sido creado por Claude) mientras juego a la version real de la busqueda de empleo.
+This game was made as a joke (everything except this message was created by Claude) while I'm playing the real version of job hunting.
+Feel free to fork it and add new offers, languages, etc.

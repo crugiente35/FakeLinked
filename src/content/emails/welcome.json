@@ -3,7 +3,7 @@
   "trigger": "start",
   "delaySeconds": 1,
   "fromName": "Equipo FakeLinked",
-  "fromAddress": "team@FakeLinked.example",
+  "fromAddress": "team@fakeLinked.example",
   "subject": {
     "es": "¡Bienvenido a FakeLinked, {{name}}!",
     "en": "Welcome to FakeLinked, {{name}}!"

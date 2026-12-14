@@ -8,7 +8,7 @@
     "reset": "Reiniciar partida",
     "resetConfirm": "¿Seguro? Se borrarán tu email, tus candidaturas y tu bandeja de entrada.",
     "address": {
-      "jobs": "https://FakeLinked.example/empleos",
+      "jobs": "https://fakelinked.example/empleos",
       "mail": "https://pigeonmail.example/bandeja"
     }
   },
